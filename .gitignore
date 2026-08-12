@@ -1,0 +1,6 @@
+config.env
+bot.log
+last_uid.txt
+venv/
+__pycache__/
+*.pyc
