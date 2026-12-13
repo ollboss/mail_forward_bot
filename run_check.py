@@ -131,7 +131,7 @@ def check_once(env):
         return
 
     log.info("Подключение к %s:%s ...", host, port)
-    M = imaplib.IMAP4_SSL(host, port, timeout=20)
+    M = imaplib.IMAP4_SSL(host, port, timeout=60)
     M.login(user, password)
     M.select("INBOX")
 
